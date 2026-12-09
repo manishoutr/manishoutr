@@ -6,20 +6,29 @@ I build and ship software that gets used in the real world: a white-label gym ma
 
 ### FITMORA - white-label gym management SaaS
 Multi-tenant platform for fitness businesses: branded member portals per gym, membership and class management, QR-based attendance check-in, GST invoicing with PDF bills, super-admin billing and audit logs.
+
 Outcome: live as a pilot deployment, built end to end from product design to hosting.
+
 Live: https://fitmora.onrender.com
+
 Next.js, React, TypeScript, PostgreSQL.
 
 ### OUTR GSS - live sports scoring platform
 Live scores, fixtures and statistics for OUTR's multi-sport tournaments: a spectator PWA with ball-by-ball commentary and points tables, scorer and admin consoles, realtime updates over WebSockets with push notifications.
+
 Outcome: used in production for the college's tournaments, including Bijay Cup.
+
 Live: https://bijaycup-live.bijaycup.workers.dev/live
+
 Cloudflare Workers, Durable Objects, D1, vanilla JS.
 
 ### CareerOS - AI career agent
 Resume parsing into a structured profile, hybrid job search (BM25 + vector embeddings) with explainable match scores, a grounded LangGraph assistant, skill-gap analysis, and resume tailoring with a logged change history.
+
 Outcome: live demo ingesting real job listings from Remotive, Arbeitnow and public Greenhouse boards.
+
 Live: https://careeros-esm5.onrender.com
+
 Python, FastAPI, React, PostgreSQL + pgvector, Claude API, LangGraph.
 
 ## Also built
